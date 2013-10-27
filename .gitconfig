@@ -1,6 +1,6 @@
 [user]
-	name = Tony Duckles
-	email = tony@nynim.org
+	name = Eric Lloyd
+	email = erlloyd@gmail.com
 
 [alias]
 	# Simple aliases
@@ -54,7 +54,7 @@
 	smtpserver = smtp.gmail.com
 	smtpserverport = 587
 	smtpencryption = tls
-	smtpuser = tony@nynim.org
+	smtpuser = erlloyd@gmail.com
 
 [color]
 	ui = auto
