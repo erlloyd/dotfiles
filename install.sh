@@ -9,7 +9,7 @@ THIS_DIR=`pwd`
 
 mkdir $DOTFILES_BAK 1>/dev/null 2>&1
 
-FILE_TO_LINK=( '.ackrc' '.bash_completion' '.bash_completion.d' '.bash_profile' '.bashrc' '.dircolors' '.gitconfig' '.gitignore' '.gitignore_global' '.gitmodules' '.inputrc' '.mintty' '.screenrc' '.toprc' '.vim' '.vimrc' )
+FILE_TO_LINK=( '.ackrc' '.bash_completion' '.bash_completion.d' '.profile' '.zshrc' '.bash_profile' '.bashrc' '.dircolors' '.gitconfig' '.gitignore' '.gitignore_global' '.gitmodules' '.inputrc' '.mintty' '.screenrc' '.toprc' '.vim' '.vimrc' )
 
 for file in "${FILE_TO_LINK[@]}"
 do

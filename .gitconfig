@@ -1,6 +1,7 @@
 [user]
 	name = Eric Lloyd
 	email = erlloyd@gmail.com
+	username = erlloyd
 
 [alias]
 	# Simple aliases
@@ -44,7 +45,7 @@
 	filemode = true
 	logallrefupdates = true
 	whitespace = space-before-tab, trailing-space
-	excludesfile = ~/.gitignore_global
+	excludesfile = /Users/lloyd/.gitignore_global
 	editor = /usr/bin/vim
 
 [diff]
@@ -78,3 +79,11 @@
 
 [push]
 	default = matching
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path = 
+[mergetool "sourcetree"]
+	cmd = /Applications/SourceTree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	trustExitCode = true
+[commit]
+	template = /Users/lloyd/.stCommitMsg
