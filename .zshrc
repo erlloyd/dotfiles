@@ -2,7 +2,7 @@
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # Path to your oh-my-zsh installation.
-export ZSH=/Users/lloyd/.oh-my-zsh
+export ZSH=~/.oh-my-zsh
 
 # Set name of the theme to load. Optionally, if you set this to "random"
 # it'll load a random theme each time that oh-my-zsh is loaded.
@@ -10,6 +10,7 @@ export ZSH=/Users/lloyd/.oh-my-zsh
 ZSH_THEME="spaceship"
 
 SPACESHIP_DOCKER_SHOW=false
+SPACESHIP_NODE_SHOW=false
 
 bindkey "^[^[[C" forward-word
 bindkey "^[^[[D" backward-word
@@ -90,5 +91,5 @@ source ~/.profile
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
-
+source "${HOME}/.oh-my-zsh/custom/themes/spaceship.zsh-theme"
 export PATH="$HOME/.yarn/bin:$PATH"

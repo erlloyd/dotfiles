@@ -45,7 +45,7 @@
 	filemode = true
 	logallrefupdates = true
 	whitespace = space-before-tab, trailing-space
-	excludesfile = /Users/lloyd/.gitignore_global
+	excludesfile = ~/.gitignore_global
 	editor = /usr/bin/vim
 
 [diff]
