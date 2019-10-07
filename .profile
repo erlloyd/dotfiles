@@ -34,4 +34,4 @@ export LOG4J_HOME=/Library/Java/log4j/Home
 
 
 export NVM_DIR="$HOME/.nvm"
-. "/usr/local/opt/nvm/nvm.sh"
+#. "/usr/local/opt/nvm/nvm.sh"
