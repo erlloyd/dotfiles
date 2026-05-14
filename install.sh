@@ -3,6 +3,11 @@
 #first, need to do this so vim works
 git config --global core.editor /usr/bin/vim
 
+# install oh my zsh
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+git clone https://github.com/spaceship-prompt/spaceship-prompt.git "$ZSH_CUSTOM/themes/spaceship-prompt" --depth=1
+ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"
+
 #now, make symlinks to all the files we just cloned
 DOTFILES_BAK=$HOME'/.dotfiles_bak'
 THIS_DIR=`pwd`
@@ -34,4 +39,4 @@ done
 #mv ~/.bash_comp $DOTFILES_BAK
 #ln -s $THIS_DIR/.ackrc ~/.ackrc
 echo "Completed installation"
-
+echo "Please install Fira Code font: https://github.com/tonsky/FiraCode/releases"
